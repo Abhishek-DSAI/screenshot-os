@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Screenshot OS · All screenshots</title>
+<meta name="description" content="Your private screenshot inbox. Find what you saved and turn screenshots into reminders, expenses, places and more.">
+<meta name="theme-color" content="#6356ef">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="src/ui.css">
+<script defer src="src/icons.js"></script>
+<script defer src="src/store.js"></script>
+<script defer src="src/extract.js"></script>
+<script defer src="src/actions.js"></script>
+<script defer src="assets/collection.js"></script>
+<script defer src="src/demo.js"></script>
+<script defer src="ocr/client.js"></script>
+<script defer src="src/app.js"></script>
+<script defer src="src/detail.js"></script>
+<script defer src="src/import.js"></script>
+</head>
+<body>
+<a class="skip" href="#gallery">Skip to screenshots</a>
+<button id="scrim" aria-label="Close sidebar" hidden></button>
+<aside id="side">
+  <div class="brand flex"><img width="38" height="38" src="assets/mark.svg" alt=""><span>Screenshot<span>OS</span></span><button class="sq only-mobile" data-cmd="mobile" aria-label="Close navigation"><i data-i="X"></i></button></div>
+  <div class="sidescroll">
+    <nav aria-label="Library" id="library"></nav>
+    <div class="sep"></div>
+    <h2 class="sidehead">Categories</h2>
+    <nav aria-label="Categories" id="categories"></nav>
+  </div>
+  <div class="sidebottom">
+    <div id="examples"></div>
+    <button data-cmd="settings" class="nav"><i data-i="Settings"></i>Settings</button>
+  </div>
+</aside>
+<div id="content">
+  <header class="between">
+    <button class="only-mobile sq" aria-label="Open navigation" data-cmd="mobile"><i data-i="Menu"></i></button>
+    <div class="search flex"><i data-i="Search"></i><input autocomplete="off" spellcheck="false" id="search" aria-label="Search screenshots" placeholder="Search screenshots, text, or tags…"><kbd id="shortcut">Ctrl K</kbd><button id="clear" class="sq" aria-label="Clear search" hidden><i data-i="X"></i></button></div>
+    <div class="flex tools">
+      <button class="sq help" data-cmd="help" title="How it works" aria-label="How it works"><i data-i="CircleHelp"></i></button>
+      <button class="btn primary" id="add" aria-label="Add screenshots"><i data-i="Plus"></i><span>Add screenshots</span></button>
+    </div>
+  </header>
+  <main>
+    <noscript>Please enable JavaScript to run Screenshot OS.</noscript>
+    <div class="between top">
+      <div class="flex"><h1 id="heading">All screenshots</h1><span id="count" aria-live="polite"></span></div>
+      <div class="flex controls">
+        <button class="btn subtle" id="select"><i data-i="SquareCheck"></i>Select</button>
+        <button class="btn subtle" id="sort" aria-expanded="false"><i data-i="ArrowDownWideNarrow"></i><span>Newest first</span><i data-i="ChevronDown"></i></button>
+        <div class="mode flex"><button class="sq" id="grid" aria-label="Grid view" title="Grid view" aria-pressed="true"><i data-i="LayoutGrid"></i></button><button class="sq" id="list" aria-label="List view" title="List view" aria-pressed="false"><i data-i="List"></i></button></div>
+      </div>
+    </div>
+    <div id="scope"></div>
+    <div id="uploadProgress" hidden></div>
+    <div id="batch" hidden></div>
+    <section id="gallery" class="grid" aria-label="Screenshots" tabindex="-1"><div class="loading"><i data-i="LoaderCircle"></i> Opening your library…</div></section>
+    <div class="foot flex"><i data-i="LockKeyhole"></i><span id="privacy">Your screenshots stay on this device.</span></div>
+  </main>
+</div>
+<dialog id="details" aria-labelledby="detailHeading"></dialog>
+<dialog id="modal" aria-labelledby="modalHeading"></dialog>
+<div id="popup" hidden></div>
+<div id="notice" role="status" hidden></div>
+<div id="drop" hidden><div><i data-i="ImagePlus"></i><h2>Drop to add screenshots</h2><p>PNG, JPG or WebP · Up to 12 MB each</p></div></div>
+<input type="file" hidden id="files" multiple accept="image/png,image/jpeg,image/webp">
+</body>
+</html>
