@@ -2,7 +2,7 @@
 
 Turn a screenshot into a reminder, expense, wishlist item, place, task or job application. A local browser app for the Rethink the Everyday buildathon.
 
-**[Open ScreenshotOS.html](ScreenshotOS.html)** in a current version of Chrome or Edge. You can copy this single file to another device. It includes the app, generated example artwork, typeface, icons, notices and the English and Hindi OCR models. It works offline without signing in.
+On GitHub, choose **Code → Download ZIP** and extract the archive. Open **[ScreenshotOS.html](ScreenshotOS.html)** from the extracted folder in a current version of Chrome or Edge. You can copy this single file to another device. It includes the app, generated example artwork, typeface, icons, notices and the English and Hindi OCR models. It works offline without signing in.
 
 ![Screenshot OS library](preview.png)
 
